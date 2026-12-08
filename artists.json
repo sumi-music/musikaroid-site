@@ -57,7 +57,17 @@
       "joined": "2026-12",
       "catalog_prefix": "MSKR",
       "tagline": "社会の理不尽さに押しつぶされそうな日々を歌で綴る。",
-      "tagline_en": "Writing down, in song, the days when she is nearly crushed by society's injustice."
+      "tagline_en": "Writing down, in song, the days when she is nearly crushed by society's injustice.",
+      "links": [
+        {
+          "label": "TIKTOK",
+          "url": "https://www.tiktok.com/@mioyukimura"
+        },
+        {
+          "label": "YOUTUBE",
+          "url": "https://www.youtube.com/@yukimuramio"
+        }
+      ]
     }
   ]
 }
