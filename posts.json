@@ -1,5 +1,32 @@
 [
   {
+    "id": "2026-12-08-welcome-yukimura-mio",
+    "date": "2026-12-08",
+    "title": "雪村澪、Musikaroid Recordsに加入",
+    "title_en": "Yukimura Mio joins Musikaroid Records",
+    "body": "雪村澪が、Musikaroid Recordsの所属アーティストとして加わりました。\n\n社会の理不尽さに押しつぶされそうな日々を歌で綴る。\n\n作詞・作曲は本人が行い、編曲と歌の音源化にAI（Suno）を使用しています。映像は、ChatGPTに指示して作成したイラストを使い、歌詞動画の編集は本人が行っています。",
+    "body_en": "Yukimura Mio has joined Musikaroid Records as an affiliated artist.\n\nWriting down, in song, the days when she is nearly crushed by society's injustice.\n\nLyrics and composition are by the performer herself. Arrangement and vocal rendering use AI (Suno). Visuals are illustrations created from ChatGPT prompts, and the lyric videos are edited by the performer herself.",
+    "image": "assets/artists/yukimura-mio.webp",
+    "links": [
+      {
+        "label": "YOUTUBE",
+        "url": "https://www.youtube.com/@yukimuramio"
+      },
+      {
+        "label": "INSTAGRAM",
+        "url": "https://www.instagram.com/yukimuramio.official/"
+      },
+      {
+        "label": "TIKTOK",
+        "url": "https://www.tiktok.com/@mioyukimura"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/mio_yukimura"
+      }
+    ]
+  },
+  {
     "id": "2026-08-30-ai-disclosure-report",
     "date": "2026-08-30",
     "title": "AIを使って音楽を配信している人へ：開示をめぐって、いま何が起きているか",

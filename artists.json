@@ -45,6 +45,19 @@
           "url": "https://www.youtube.com/@kuusouneiro"
         }
       ]
+    },
+    {
+      "id": "yukimura-mio",
+      "name": "雪村澪",
+      "name_en": "Yukimura Mio",
+      "role": "所属アーティスト",
+      "role_en": "Artist",
+      "url": "https://www.youtube.com/@yukimuramio",
+      "image": "assets/artists/yukimura-mio.webp",
+      "joined": "2026-12",
+      "catalog_prefix": "MSKR",
+      "tagline": "社会の理不尽さに押しつぶされそうな日々を歌で綴る。",
+      "tagline_en": "Writing down, in song, the days when she is nearly crushed by society's injustice."
     }
   ]
 }
